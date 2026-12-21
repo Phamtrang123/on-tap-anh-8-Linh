@@ -1,0 +1,577 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Ôn tập Tiếng Anh 8</title>
+<meta name="claude:search" content="Trang ôn tập tiếng Anh lớp 8 cho kỳ kiểm tra cuối học kỳ 1, gồm 75 câu: Language Focus, Reading và Writing về Units 1-5 (Leisure Time, Life in the Countryside, Teenagers, Ethnic Groups of Viet Nam, Our Customs and Traditions). Học sinh nhập tên, lọc theo phần hoặc dạng bài, tùy chọn trộn đáp án, bấm Submit để chấm điểm và xem lời giải từng câu, rồi làm lại nhiều lần. Giống một bài quiz trắc nghiệm và điền từ.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;700;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout concept: a deep-red masthead like a printed exam sheet, then one narrow reading column of question cards; a fixed status bar at the bottom carries progress and Submit. */
+:root{
+  --bg:#f6f3f4; --surface:#ffffff; --surface-2:#f0ebed; --ink:#211b1d; --ink-2:#5f5558; --line:#e1d9db;
+  --red:#8a1620; --red-deep:#6a0f18; --on-red:#ffffff; --on-red-2:#f3d3d6;
+  --accent:#a31f2b; --on-accent:#ffffff; --red-ink:#9a1b26;
+  --ok:#16794a; --on-ok:#ffffff; --ok-bg:#e4f4ea;
+  --bad:#b3261e; --on-bad:#ffffff; --bad-bg:#fbe8e6;
+  --focus:#2a6df4; --shadow:0 1px 2px rgba(33,27,29,.06),0 4px 14px rgba(33,27,29,.05);
+  --f-head:"Be Vietnam Pro","Segoe UI",system-ui,-apple-system,sans-serif;
+  --f-body:Inter,"Segoe UI",system-ui,-apple-system,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#151213; --surface:#1f1b1c; --surface-2:#292324; --ink:#f1ecec; --ink-2:#b8adae; --line:#3a3233;
+    --red:#7a1219; --red-deep:#5a0c12; --on-red-2:#f0c9cd;
+    --accent:#c8323d; --red-ink:#ff9ea6;
+    --ok:#5fd08f; --on-ok:#0c2416; --ok-bg:#14301f;
+    --bad:#ff8a80; --on-bad:#3a0c09; --bad-bg:#3a1a18;
+    --focus:#7aa7ff; --shadow:0 1px 2px rgba(0,0,0,.4);
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#151213; --surface:#1f1b1c; --surface-2:#292324; --ink:#f1ecec; --ink-2:#b8adae; --line:#3a3233;
+  --red:#7a1219; --red-deep:#5a0c12; --on-red-2:#f0c9cd;
+  --accent:#c8323d; --red-ink:#ff9ea6;
+  --ok:#5fd08f; --on-ok:#0c2416; --ok-bg:#14301f;
+  --bad:#ff8a80; --on-bad:#3a0c09; --bad-bg:#3a1a18;
+  --focus:#7aa7ff; --shadow:0 1px 2px rgba(0,0,0,.4);
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.55 var(--f-body);margin:0;padding-block:0 130px}
+.wrap{max-width:860px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+
+/* masthead */
+.hero{background:linear-gradient(160deg,var(--red) 0%,var(--red-deep) 100%);color:var(--on-red);margin-top:calc(-1 * env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 28px);padding-bottom:28px}
+.eyebrow{margin:0;font-size:.74rem;letter-spacing:.09em;text-transform:uppercase;color:var(--on-red-2)}
+.hero h1{margin:.25em 0 .2em;font:800 clamp(2.2rem,8vw,3.5rem)/1.05 var(--f-head);letter-spacing:.01em}
+.lede{margin:0 0 18px;max-width:58ch;font-size:1.02rem}
+.units{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.units li{font-size:.78rem;padding:4px 11px;border:1px solid rgba(255,255,255,.35);border-radius:999px;color:var(--on-red)}
+.units b{font-weight:700;margin-right:4px}
+
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:var(--shadow)}
+.namebox{margin-top:20px}
+.namebox label{display:block;font:700 .95rem var(--f-head);margin-bottom:8px}
+.namebox input{width:100%;max-width:440px;padding:10px 12px;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px}
+.namebox input:focus-visible,.fill:focus-visible{outline:2px solid var(--focus);outline-offset:1px}
+.err{color:var(--bad);font-size:.88rem;margin:8px 0 0}
+
+/* filters */
+.filters{margin:22px 0 6px}
+.flabel{display:block;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2);margin-bottom:6px}
+.frow{margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:500 .85rem var(--f-body);padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);cursor:pointer}
+.chip i{font-style:normal;opacity:.65;margin-left:5px;font-variant-numeric:tabular-nums}
+.chip:hover{border-color:var(--ink-2)}
+.chip.on{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.chip:focus-visible,.btn:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+.shuf{display:inline-flex;align-items:center;gap:9px;font-size:.93rem;cursor:pointer;margin-top:2px}
+.shuf input{width:18px;height:18px;accent-color:var(--accent);margin:0}
+.shufnote{display:block;font-size:.8rem;color:var(--ink-2);margin:4px 0 0 27px}
+
+/* groups */
+h2.part{margin:38px 0 2px;padding-bottom:8px;border-bottom:1px solid var(--line);font:800 .8rem var(--f-head);letter-spacing:.16em;color:var(--red-ink)}
+.grp{margin-top:26px}
+.gh h3{margin:0;font:700 1.25rem/1.25 var(--f-head)}
+.instr{margin:4px 0 0;color:var(--ink-2);font-size:.92rem}
+.passage{margin:14px 0 0;line-height:1.75}
+.passage p{margin:0 0 10px}
+.passage p:last-child{margin:0}
+.pn{display:inline-grid;place-items:center;width:1.45em;height:1.45em;border-radius:50%;background:var(--surface-2);color:var(--ink-2);font-size:.72rem;font-weight:700;margin-right:.55em;vertical-align:.1em}
+.gap{display:inline-grid;place-items:center;min-width:2.3em;padding:0 .4em;border-radius:6px;background:var(--surface-2);border-bottom:2px solid var(--ink-2);font-size:.85em;line-height:1.5}
+.blank{display:inline-block;min-width:5.5em;border-bottom:2px solid var(--ink-2);margin:0 .2em}
+u{text-decoration-thickness:2px;text-underline-offset:3px}
+.qs{display:grid;gap:12px;margin-top:14px}
+
+/* question card */
+.q{display:grid;grid-template-columns:2rem minmax(0,1fr);gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px}
+.q.right{border-color:var(--ok)}
+.q.wrong{border-color:var(--bad)}
+.num{width:2rem;height:2rem;border-radius:50%;background:var(--surface-2);display:grid;place-items:center;font:700 .85rem var(--f-head);font-variant-numeric:tabular-nums}
+.q.right .num{background:var(--ok);color:var(--on-ok)}
+.q.wrong .num{background:var(--bad);color:var(--on-bad)}
+.qbody{min-width:0}
+.qtext{font-weight:500;margin-bottom:12px;overflow-wrap:anywhere}
+.lines{list-style:none;margin:0 0 12px;padding:0;display:grid;gap:6px}
+.lines li{background:var(--surface-2);border-radius:8px;padding:8px 12px;font-size:.95rem}
+.lines b{margin-right:4px}
+.signbox{display:inline-block;background:#ffffff;border:1px solid var(--line);border-radius:12px;padding:8px;margin-bottom:12px}
+.signbox svg{display:block}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:8px}
+.opts.long{grid-template-columns:1fr}
+.opt{position:relative;display:flex;align-items:center;gap:10px;min-width:0;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);cursor:pointer}
+.opt:hover{background:var(--surface-2)}
+.opt input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.opt input:disabled{cursor:default}
+.badge{flex:none;width:26px;height:26px;border-radius:50%;border:1.5px solid var(--ink-2);display:grid;place-items:center;font:700 .78rem var(--f-head)}
+.otxt{min-width:0;overflow-wrap:anywhere}
+.mark{margin-left:auto;font-weight:800}
+.opt.picked{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 9%,var(--surface))}
+.opt.picked .badge{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.opt input:focus-visible ~ .badge{outline:2px solid var(--focus);outline-offset:2px}
+.opt.key{border-color:var(--ok);background:var(--ok-bg)}
+.opt.key .badge{background:var(--ok);border-color:var(--ok);color:var(--on-ok)}
+.opt.miss{border-color:var(--bad);background:var(--bad-bg)}
+.opt.miss .badge{background:var(--bad);border-color:var(--bad);color:var(--on-bad)}
+.opt.key:hover,.opt.miss:hover{background:inherit}
+
+/* typed answers */
+.fill{font:inherit;color:var(--ink);background:var(--surface-2);border:1px solid var(--line);border-bottom:2px solid var(--ink-2);border-radius:8px;padding:2px 10px;width:11em;max-width:100%;min-width:0;margin:0 .25em}
+.fill.wide{flex:1 1 220px;width:auto;margin:0}
+.fill.ok{border-color:var(--ok);background:var(--ok-bg)}
+.fill.bad{border-color:var(--bad);background:var(--bad-bg)}
+.hint{display:inline-block;font:700 .72rem var(--f-head);letter-spacing:.06em;padding:2px 8px;border-radius:6px;background:var(--surface-2);color:var(--red-ink);margin-left:4px}
+.trans{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.arrow{color:var(--ink-2)}
+.lead{font-weight:500}
+
+/* feedback */
+.fb{margin-top:14px;padding:12px 14px;border-radius:10px;background:var(--surface-2)}
+.fb.good{background:var(--ok-bg)}
+.fb.bad{background:var(--bad-bg)}
+.fbh{margin:0 0 6px;display:flex;align-items:center;gap:8px;font:700 .92rem var(--f-head)}
+.fb.good .fbh{color:var(--ok)}
+.fb.bad .fbh{color:var(--bad)}
+.ico{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:currentColor}
+.ico b{color:var(--surface);font-size:.78rem;line-height:1}
+.fbl{margin:0 0 4px;font-size:.93rem;overflow-wrap:anywhere}
+.fbl span{display:inline-block;min-width:4.6em;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2)}
+.fbe{margin:6px 0 0;font-size:.92rem}
+.fbn{margin:6px 0 0;font-size:.85rem;color:var(--ink-2)}
+
+/* result */
+.result{margin-top:26px;scroll-margin-top:12px}
+.rtop{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:flex-end;justify-content:space-between}
+.rwho{margin:0;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2)}
+.score{margin:2px 0 0;font:800 clamp(2.6rem,10vw,3.8rem)/1 var(--f-head);color:var(--red-ink);font-variant-numeric:tabular-nums}
+.score small{font-size:.45em;font-weight:700;color:var(--ink-2);margin-left:6px}
+.rmsg{margin:8px 0 0;max-width:46ch}
+.ten{font:800 1.6rem var(--f-head);text-align:right;font-variant-numeric:tabular-nums}
+.ten small{display:block;font:500 .72rem var(--f-body);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2)}
+.rows{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:9px}
+.rows li{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,2fr) 3.2em;gap:12px;align-items:center;font-size:.9rem}
+.rbar{height:8px;border-radius:4px;background:var(--surface-2);overflow:hidden;display:block}
+.rbar i{display:block;height:100%;background:var(--ok)}
+.rs{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.ract{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.only-wrong .q.right{display:none}
+
+/* bottom bar */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--surface);border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(0,0,0,.08);padding-bottom:env(safe-area-inset-bottom,0px)}
+.barin{max-width:860px;margin:0 auto;display:flex;align-items:center;gap:16px;padding-block:12px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.stat{flex:1;min-width:0}
+.statline{font-size:.95rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.statline strong{font:800 1.1rem var(--f-head);font-variant-numeric:tabular-nums}
+.track{height:6px;border-radius:3px;background:var(--surface-2);margin-top:6px;overflow:hidden}
+.fillbar{height:100%;width:0;background:var(--accent);transition:width .25s ease}
+.fillbar.done{background:var(--ok)}
+.btn{font:700 .95rem var(--f-head);padding:11px 24px;border-radius:10px;border:1.5px solid var(--accent);background:var(--accent);color:var(--on-accent);cursor:pointer}
+.btn.ghost{background:transparent;color:var(--red-ink);border-color:var(--red-ink)}
+.bar .btn{flex:none}
+@media (prefers-reduced-motion:reduce){.fillbar{transition:none}}
+@media (max-width:480px){.rows li{grid-template-columns:minmax(0,1fr) 3em}.rows .rbar{grid-column:1 / -1;grid-row:2}.ten{text-align:left}}
+</style>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Trường THCS phường Bắc Nha Trang · Ôn tập kiểm tra cuối kỳ 1 · Năm học 2026–2027</p>
+    <h1>TIẾNG ANH 8</h1>
+    <p class="lede">Làm lại bao nhiêu lần tùy thích. Bấm Submit để chấm điểm và xem lời giải từng câu, rồi bấm Try again để luyện tiếp.</p>
+    <ul class="units" aria-label="Contents">
+      <li><b>Unit 1</b>Leisure Time</li>
+      <li><b>Unit 2</b>Life in the Countryside</li>
+      <li><b>Unit 3</b>Teenagers</li>
+      <li><b>Unit 4</b>Ethnic Groups of Viet Nam</li>
+      <li><b>Unit 5</b>Our Customs and Traditions</li>
+    </ul>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="card namebox">
+    <label for="name">Your name</label>
+    <input id="name" type="text" placeholder="Type your full name" autocomplete="name" maxlength="80">
+    <p class="err" id="nameErr" hidden>Hãy nhập họ tên trước khi nộp bài.</p>
+  </section>
+
+  <section class="filters" aria-label="Filter questions">
+    <div class="frow"><span class="flabel">Part</span><div class="chips" id="fpart"></div></div>
+    <div class="frow"><span class="flabel">Type</span><div class="chips" id="ftype"></div></div>
+    <label class="shuf"><input type="checkbox" id="shuffle"> Shuffle answer choices each attempt</label>
+    <span class="shufnote">Áp dụng cho các câu chưa trả lời và cho lần làm tiếp theo.</span>
+  </section>
+
+  <div id="list"></div>
+</main>
+
+<div class="bar" role="region" aria-label="Progress">
+  <div class="barin">
+    <div class="stat">
+      <div class="statline"><strong id="statMain">0 / 0</strong> <span id="statSub">answered</span></div>
+      <div class="track"><div class="fillbar" id="fillbar"></div></div>
+    </div>
+    <button class="btn" id="submit" type="button">Submit</button>
+  </div>
+</div>
+
+<script>
+(function(){
+/*DATA_START*/
+var I_MC="Write the letter A, B, C or D to indicate the option that best fits each of the following questions.";
+var I_SYN="Choose the word CLOSEST in meaning to the underlined word in the following question.";
+var I_ANT="Choose the word OPPOSITE in meaning to the underlined word in the following question.";
+var I_SIGN="Choose the best answer to each of the following questions.";
+var I_ERR="Choose the underlined part that needs correction in each of the following.";
+var I_EXC="Choose the most suitable response to complete the following exchange.";
+var I_CLZ="Read the passage and choose the option that best fits each of the numbered blanks.";
+var I_RC="Read the passage and choose the correct answer to each of the questions.";
+var I_ARR="Choose the best arrangement of sentences to make a logical text.";
+var I_WF="Complete each of the following sentences with the suitable form of the word in the bracket.";
+var I_FIN="Finish the second sentence in such a way that it means the same as the sentence given, using the given words.";
+var mc=function(q,o,a,e,x){return Object.assign({q:q,o:o,a:a,e:e},x||{});};
+var tx=function(q,accept,model,e,x){return Object.assign({q:q,accept:accept,model:model,e:e,text:true},x||{});};
+var BL=function(n){return "Best option for {"+n+"}";};
+
+var G=[
+/* ---------- LANGUAGE FOCUS ---------- */
+{id:"voc",part:"lf",title:"Vocabulary",chip:"Vocabulary",instr:I_MC,items:[
+ mc("People ____ bamboo poles with small bells and lanterns.",["maintain","cook","decorate","hang"],2,"decorate ... with ... = trang trí bằng ...: cây nêu được trang trí bằng chuông nhỏ và đèn lồng."),
+ mc("We have a ____ every New Year's Day.",["family reunion","martial arts","chase away","table manners"],0,"have a family reunion = có buổi đoàn tụ gia đình. Các cụm còn lại (võ thuật, đuổi đi, quy tắc ăn uống) không hợp nghĩa."),
+ mc("We visit pagodas to bow to Buddha and ____ for a lucky new year.",["pray","build","place","dance"],0,"pray for sth = cầu nguyện cho điều gì: đi chùa lạy Phật và cầu nguyện cho năm mới may mắn."),
+ mc("Many ethnic groups in the Central Highlands live in ____ houses.",["stilt","terraced","bamboo","communal"],0,"stilt houses = nhà sàn, kiểu nhà quen thuộc của nhiều dân tộc ở Tây Nguyên."),
+ mc("The ____ house is the place where villagers gather for festivals and meetings.",["cottage","communal","detached","modern"],1,"communal house = nhà chung (nhà rông) của buôn làng, nơi dân làng họp và tổ chức lễ hội."),
+ mc("Ethnic minorities often grow rice on ____ fields in mountainous areas.",["flat","coastal","terraced","crowded"],2,"terraced fields = ruộng bậc thang, nơi trồng lúa ở vùng núi."),
+ mc("Many teenagers feel a lot of ____ because of schoolwork and exams.",["leisure","comfort","hobby","pressure"],3,"feel pressure = cảm thấy áp lực. Áp lực đến từ bài vở và kỳ thi."),
+ mc("Farmers often use buffaloes to pull carts and ____ cattle in the fields.",["herd","relax","surf","message"],0,"herd cattle = chăn dắt đàn gia súc. Relax, surf, message không đi với 'cattle'.")
+]},
+{id:"gra",part:"lf",title:"Grammar",chip:"Grammar",instr:I_MC,items:[
+ mc("It takes more than ____ hour to drive to Can Gio.",["the","Ø","a","an"],3,"Chữ 'hour' có âm đầu là nguyên âm /aʊ/ (h câm), nên dùng 'an': more than an hour."),
+ mc("There isn't ____ airport near where we live.",["the","Ø","an","a"],2,"'airport' bắt đầu bằng âm nguyên âm, là danh từ đếm được số ít và chưa xác định, nên dùng 'an'."),
+ mc("Mike and Thomas come from ____ Canada.",["Ø","a","the","an"],0,"Tên quốc gia (Canada) không dùng mạo từ, nên chọn Ø."),
+ mc("How ____ ethnic groups live in Viet Nam?",["much","many","little","a lot"],1,"'ethnic groups' là danh từ đếm được số nhiều, nên hỏi 'How many ...?'."),
+ mc("We don't have ____ information about that traditional festival.",["many","a few","much","some"],2,"'information' là danh từ không đếm được. Câu phủ định dùng 'much'."),
+ mc("She bought ____ colourful lanterns to decorate the living room before Tet.",["a little","much","an","a few"],3,"'lanterns' là danh từ đếm được số nhiều, nghĩa 'một vài' nên dùng 'a few'. 'a little' và 'much' đi với danh từ không đếm được."),
+ mc("People in the countryside often walk ____ than people in busy cities.",["slowly","more slowly","slow","most slowly"],1,"So sánh hơn của trạng từ dài: more + adv + than. Câu có 'than' nên chọn 'more slowly'."),
+ mc("Nam had too much homework, ____ he couldn't join his friends at the football club.",["but","or","so","however"],2,"Quan hệ nguyên nhân – kết quả (nhiều bài tập nên không thể tham gia câu lạc bộ), nên dùng 'so'.")
+]},
+{id:"pre",part:"lf",title:"Preposition",chip:"Preposition",instr:I_MC,items:[
+ mc("Many Vietnamese people prepare offerings ____ their ancestors during Tet.",["to","for","with","about"],1,"prepare offerings for sb = chuẩn bị lễ vật cho ai (đáp án theo đề)."),
+ mc("My brother is fond ____ playing board games with his friends.",["in","on","of","at"],2,"be fond of + V-ing = thích làm gì."),
+ mc("Children look forward ____ receiving lucky money at Tet.",["at","on","to","for"],2,"look forward to + V-ing = mong chờ làm gì."),
+ mc("Teenagers should share their problems ____ their parents or teachers.",["with","for","about","from"],0,"share sth with sb = chia sẻ điều gì với ai.")
+]},
+{id:"wf1",part:"lf",title:"Word form",chip:"Word form",instr:I_MC,items:[
+ mc("Visitors should behave ____ when entering a temple or participating in a solemn family ceremony.",["respect","respectful","respectfully","respectable"],2,"Cần trạng từ bổ nghĩa cho động từ 'behave': respectfully (một cách tôn trọng)."),
+ mc("Making handmade gifts is a ____ activity for young people.",["create","creatively","creation","creative"],3,"Cần tính từ đứng trước danh từ 'activity': creative (sáng tạo)."),
+ mc("In many cultures, the ____ of ancient storytelling has been passed down orally from generation to generation.",["tradition","traditional","traditionally","traditionalism"],0,"Sau 'the' và trước 'of' cần danh từ: the tradition of ancient storytelling (truyền thống kể chuyện cổ)."),
+ mc("She always checks her schoolwork ____ before handing it in to the teacher.",["careful","care","careless","carefully"],3,"Cần trạng từ bổ nghĩa cho động từ 'checks': carefully (cẩn thận).")
+]},
+{id:"syn",part:"lf",title:"Closest in meaning",chip:"Synonyms",instr:I_SYN,items:[
+ mc("My grandparents always try their best to find ways to preserve our family [[unity]].",["difference","friendship","union","bond"],3,"unity (sự đoàn kết, gắn bó) gần nghĩa nhất với bond (mối gắn kết)."),
+ mc("I am [[certain]] that he will be satisfied with my DIY project.",["uncertain","sure","happy","afraid"],1,"certain = sure (chắc chắn). 'uncertain' là từ trái nghĩa."),
+ mc("People shouldn't wear short shorts and tank tops. This is [[disrespectful]].",["rude","kind","impolite","polite"],[0,2],"disrespectful (thiếu tôn trọng, vô lễ) đồng nghĩa với rude và impolite. Kind và polite là nghĩa ngược lại.",{note:"Trên đề gốc cả 'rude' và 'impolite' đều được đánh dấu. Hai từ này đồng nghĩa nên bài này chấp nhận cả hai."})
+]},
+{id:"ant",part:"lf",title:"Opposite in meaning",chip:"Antonyms",instr:I_ANT,items:[
+ mc("Anna [[broke with]] the family tradition and chose to be a singer instead of being a teacher.",["united","followed","connected","joined"],1,"break with the tradition = từ bỏ truyền thống, trái nghĩa với followed (làm theo, nối tiếp truyền thống)."),
+ mc("I prefer doing [[outdoor]] activities such as cycling and playing football.",["outside","active","indoor","healthy"],2,"outdoor (ngoài trời) trái nghĩa với indoor (trong nhà)."),
+ mc("People in some far-away mountainous regions still keep their [[traditional]] way of life.",["modern","usual","established","accepted"],0,"traditional (truyền thống) trái nghĩa với modern (hiện đại).")
+]},
+{id:"sig",part:"lf",title:"Signs",chip:"Signs",instr:I_SIGN,items:[
+ mc("What does the sign mean?",["Wear shoes inside.","Take off your shoes before entering.","Buy new shoes here.","Clean your shoes."],1,"Biển có hình chiếc giày bị gạch chéo: hãy cởi giày trước khi vào.",{sign:"shoes"}),
+ mc("What does the sign mean?",["Take the dog for a walk.","Be careful with dog.","Don't feed the dog.","Play with the dog."],1,"'DANGER – BEWARE OF DOG' nghĩa là cẩn thận, có chó dữ.",{sign:"dog"}),
+ mc("What does the sign mean?",["You must not use a mobile phone here.","You must not use a camera here.","If you eat or drink this it will kill you.","You must wash your hands."],0,"Biển có hình điện thoại bị gạch chéo: cấm sử dụng điện thoại di động.",{sign:"phone"})
+]},
+{id:"err",part:"lf",title:"Error correction",chip:"Error spotting",instr:I_ERR,items:[
+ mc("The children put [[an]] kumquat tree [[in]] front of their house to [[bring]] good [[luck]].",["an","in","bring","luck"],0,"'kumquat' bắt đầu bằng phụ âm /k/, nên dùng 'a kumquat tree', không dùng 'an'."),
+ mc("[[People]] often give [[a]] lucky money [[to]] children [[during]] Tet.",["People","a","to","during"],1,"'lucky money' là danh từ không đếm được nên không dùng 'a'. Sửa: give lucky money."),
+ mc("[[During Tet]], Vietnamese families [[often]] [[decorate]] the house with [[a flowers]].",["During Tet","often","decorate","a flowers"],3,"'flowers' là danh từ số nhiều nên không dùng 'a'. Sửa: with flowers."),
+ mc("My uncle [[goes]] to [[the]] work by [[bus]] every [[morning]].",["goes","the","bus","morning"],1,"go to work = đi làm, không dùng 'the'. Sửa: goes to work by bus."),
+ mc("Teenagers feel stressed [[easily]], [[however]] they still stay up late [[to use]] social [[media]].",["easily","however","to use","media"],1,"'however' không dùng để nối hai mệnh đề bằng dấu phẩy. Sửa: ..., but they still stay up late (hoặc: ... easily. However, they still ...).")
+]},
+{id:"exc",part:"lf",title:"Exchanges",chip:"Exchanges",instr:I_EXC,items:[
+ mc("Hoa is having dinner with a Vietnamese family for the first time.\nHoa: I'm not sure about table manners in Vietnam. What should I do?\nLan: ____",["You should start eating before everyone else.","You should wait for the older people to start eating.","You shouldn't use chopsticks.","You should talk loudly during the meal."],1,"Lời khuyên đúng với phép lịch sự khi ăn cơm của người Việt: đợi người lớn tuổi bắt đầu ăn trước. Các lời khuyên còn lại đều bất lịch sự."),
+ mc("Nam is going to visit a pagoda with his family during Tet.\nNam: What should I wear when visiting a pagoda?\nMinh: ____",["You should make a lot of noise.","You should wear polite and comfortable clothes.","You shouldn't take off your shoes.","You should run around the pagoda."],1,"Đi chùa cần ăn mặc lịch sự, kín đáo và giữ trang nghiêm. Các đáp án còn lại là hành vi không phù hợp."),
+ mc("Lan tells her teacher that she feels stressed about her exams.\nTeacher: You should take short breaks and talk to someone you trust.\nLan: ____",["That's a good idea. Thank you.","I don't think so.","You're welcome.","Never mind."],0,"Khi được cho lời khuyên, đáp lại bằng 'That's a good idea. Thank you.'. 'You're welcome' là câu đáp lại lời cảm ơn.")
+]},
+/* ---------- READING ---------- */
+{id:"r1",part:"rd",title:"Cloze test 1",chip:"Cloze 1",instr:I_CLZ,numbered:false,passage:[
+ "Viet Nam is a multi-ethnic country with 54 ethnic groups. The Viet (Kinh) people account for about 85% of the population, while the other 53 groups live mostly {1} the mountainous regions. Each ethnic group has {2} own unique culture, language, and traditional costumes. For example, many groups in the northern highlands live in stilt houses and hold colourful festivals to celebrate the new {3}. People in these communities are very friendly and {4}. During festivals, they often {5} folk songs and dance together to the sound of gongs and bamboo flutes. Preserving these cultural values helps keep Viet Nam's heritage rich and diverse."
+],items:[
+ mc(BL(1),["in","to","of","on"],0,"live in the mountainous regions = sống ở các vùng núi."),
+ mc(BL(2),["its","their","a","an"],0,"'Each ethnic group' là chủ ngữ số ít nên dùng tính từ sở hữu 'its': its own unique culture."),
+ mc(BL(3),["harvest","ornament","lantern","ancestor"],0,"celebrate the new harvest = mừng vụ mùa mới, hợp với các lễ hội của đồng bào vùng cao."),
+ mc(BL(4),["hospital","hospitality","hospitable","hospitably"],2,"Sau 'very friendly and' cần tính từ song song với 'friendly': hospitable (hiếu khách)."),
+ mc(BL(5),["sing","sings","sang","singing"],0,"Chủ ngữ 'they' số nhiều, có trạng từ 'often', động từ chia ở hiện tại đơn nguyên mẫu: sing.")
+]},
+{id:"r2",part:"rd",title:"Cloze test 2",chip:"Cloze 2",instr:I_CLZ,passage:[
+ "Tet is the most important festival in Vietnam. It is a special time when family members come together to {1} the new year and enjoy their traditional customs. Before Tet, people often clean and decorate their houses with flowers, colorful lights and ornamental trees. Many families also prepare special food such as chung cakes and gio. On New Year's Eve, people often gather {2} their homes to enjoy a special meal. Children are usually excited because they receive {3} lucky money from adults. In some families, children also visit their grandparents and wish them good health and {4}. It is important to show respect to older people during Tet. Young people should greet them politely and listen to their advice. In the past, people often {5} traditional games during the holiday. Today, many families still enjoy these activities because they help maintain Vietnamese traditions and bring family members closer together."
+],items:[
+ mc(BL(1),["decorate","celebrate","play","remember"],1,"come together to celebrate the new year = sum họp để đón năm mới."),
+ mc(BL(2),["in","on","at","by"],2,"gather at their homes = tụ họp tại nhà của họ."),
+ mc(BL(3),["an","a","the","Ø"],3,"'lucky money' là danh từ không đếm được, không dùng 'a/an', nên chọn Ø."),
+ mc(BL(4),["long","longevity","longer","lengthen"],1,"wish them good health and longevity = chúc ông bà khỏe mạnh và sống lâu (longevity = tuổi thọ)."),
+ mc(BL(5),["play","plays","played","are playing"],2,"'In the past' chỉ quá khứ, dùng quá khứ đơn: people often played traditional games.")
+]},
+{id:"rc",part:"rd",title:"Reading comprehension",chip:"Comprehension",instr:I_RC,numbered:true,passage:[
+ "In many Vietnamese families, sharing meals is an important tradition. It is not only a time to enjoy food but also an opportunity for family members to talk and spend time together. Vietnamese people have some special rules when eating with others.",
+ "Before a meal, younger family members often invite older people to start eating first. This is a way to show respect. People usually wait until everyone is seated before they begin. When using chopsticks, they should not stick **them** upright in a bowl of rice because this action is associated with funeral customs. They should also avoid making loud noises while eating.",
+ "During a meal, family members often share dishes and use serving spoons to take food. Guests are sometimes offered the best dishes to make them feel welcome. These customs may seem unusual to visitors, but they show kindness and **consideration**. Learning them helps people understand Vietnamese culture and behave politely when having meals with Vietnamese families."
+],items:[
+ mc("What is the passage mainly about?",["Traditional Vietnamese food.","Vietnamese table manners.","Family meals in other countries.","Popular Vietnamese festivals."],1,"Cả bài nói về những quy tắc khi ăn chung với gia đình Việt Nam, tức là cách cư xử trên bàn ăn (table manners)."),
+ mc("The word \"consideration\" in paragraph 3 is CLOSEST in meaning to ____.",["care","anger","surprise","sadness"],0,"'kindness and consideration' = sự tử tế và sự quan tâm, chu đáo. Gần nghĩa nhất với care."),
+ mc("According to the passage, what should younger family members do before a meal?",["They should serve food to everyone.","They should eat before older people.","They should invite older people to start eating first.","They should prepare special dishes for guests."],2,"Đoạn 2: 'younger family members often invite older people to start eating first'."),
+ mc("The word \"them\" in paragraph 2 refers to ____.",["younger family members","older people","chopsticks","funeral customs"],2,"Đoạn 2: 'When using chopsticks, they should not stick them upright in a bowl of rice' nên 'them' = chopsticks."),
+ mc("Which of the following is NOT TRUE according to the passage?",["Sharing meals is an important tradition in many Vietnamese families.","People should wait until everyone is seated before eating.","Vietnamese people often use serving spoons to take food.","Vietnamese people should stick chopsticks upright in a bowl of rice."],3,"Đoạn 2 nói không nên cắm đũa thẳng đứng vào bát cơm vì liên quan đến tang lễ. Vậy câu D sai.")
+]},
+/* ---------- WRITING ---------- */
+{id:"arr",part:"wr",title:"Sentence arrangement",chip:"Arranging",instr:I_ARR,items:[
+ mc("Having meals together is a Vietnamese family tradition. Family members should follow some rules.",["b – c – a","a – b – c","c – a – b","b – a – c"],0,"Trước bữa ăn (b), trong bữa ăn (c), cuối cùng cảm ơn người nấu (a): b – c – a.",{lines:[["a","Finally, everyone thanks the person who prepared the meal."],["b","Before eating, younger people usually invite the older members to start first."],["c","During the meal, people share dishes and use serving spoons to take food."]]}),
+ mc("The Mid-Autumn Festival is special for Vietnamese children. Families celebrate it with many activities.",["a – b – c","b – c – a","b – a – c","c – a – b"],2,"Trước lễ hội mua hoặc làm đèn lồng (b), đêm hội rước đèn và xem múa lân (a), sau khi xem biểu diễn thì ăn bánh trung thu (c): b – a – c.",{lines:[["a","On the festival night, children carry their lanterns through the streets and watch exciting lion dances."],["b","Before the festival, parents often buy or make colourful lanterns for their children."],["c","After watching the performances, families enjoy mooncakes and tea together."]]}),
+ mc("My family has a special custom on ancestors' death anniversaries. We follow it to show respect and remember them.",["a – b – c","c – a – b","b – c – a","a – c – b"],1,"Dựa vào các từ nối thứ tự: First (c), After that (a), Finally (b): c – a – b.",{lines:[["a","After that, we prepare traditional dishes and place them on the family altar as offerings."],["b","Finally, all family members gather to remember our ancestors and have a meal together."],["c","First, we clean the family altar and arrange fresh flowers on it."]]})
+]},
+{id:"wf2",part:"wr",title:"Word form (type your answer)",chip:"Word form (write)",instr:I_WF,items:[
+ tx("People in my hometown are very ____ and always welcome visitors warmly.",["hospitable"],"hospitable","Sau 'very' cần tính từ: hospitable (hiếu khách).",{hint:"HOSPITALITY"}),
+ tx("Vietnamese people often buy ____ items to decorate their houses at Tet.",["decorative"],"decorative","Cần tính từ đứng trước danh từ 'items': decorative items (đồ trang trí).",{hint:"DECORATE"}),
+ tx("Tet is one of the most important ____ in Vietnam.",["traditions"],"traditions","'one of the most important' + danh từ số nhiều: traditions.",{hint:"TRADITION"}),
+ tx("Teenagers need good ____ to stay focused on their lessons.",["concentration"],"concentration","Sau tính từ 'good' cần danh từ: concentration (sự tập trung).",{hint:"CONCENTRATE"}),
+ tx("People should behave ____ when visiting a temple.",["respectfully"],"respectfully","Sau động từ 'behave' cần trạng từ: respectfully.",{hint:"RESPECTFUL"}),
+ tx("Nam speaks English ____ than he did last year because he practises every day.",["more fluently"],"more fluently","Có 'than' nên dùng so sánh hơn của trạng từ dài: more fluently.",{hint:"FLUENT"}),
+ tx("My brother is fond of ____ traditional folk songs.",["singing"],"singing","be fond of + V-ing: singing.",{hint:"SING"}),
+ tx("Thank you for ____ me with the festival preparations.",["helping"],"helping","Thank you for + V-ing: helping.",{hint:"HELP"})
+]},
+{id:"fin",part:"wr",title:"Finish the second sentence",chip:"Sentence transformation",instr:I_FIN,items:[
+ tx("Nam spends two hours doing his homework every evening.",["Nam two hours to do his homework every evening","Nam 2 hours to do his homework every evening"],"Nam two hours to do his homework every evening","Spend time + V-ing = It takes + O + time + to V.",{lead:"It takes",tail:"."}),
+ tx("We spent three days preparing for the village festival.",["us three days to prepare for the village festival","us 3 days to prepare for the village festival"],"us three days to prepare for the village festival","Câu gốc ở quá khứ nên dùng 'took': It took + O + time + to V. 'We' chuyển thành 'us'.",{lead:"It took",tail:"."}),
+ tx("It's not a good idea to stay up too late before an exam.",["shouldn't stay up too late before an exam","should not stay up too late before an exam"],"shouldn't stay up too late before an exam","It's not a good idea to V = You shouldn't + V.",{lead:"You",tail:"."}),
+ tx("Although he was tired, he finished all his homework.",["tired but he finished all his homework"],"tired, but he finished all his homework","Although + mệnh đề 1, mệnh đề 2 = mệnh đề 1, but + mệnh đề 2. Chỉ dùng một trong hai từ nối.",{lead:"He was",tail:"."}),
+ tx("Although the village is small, it attracts many tourists every year.",["small but it attracts many tourists every year"],"small, but it attracts many tourists every year","Chuyển 'Although' thành 'but': The village is small, but it attracts many tourists every year.",{lead:"The village is",tail:"."}),
+ tx("There isn't much sugar in my cup of tea.",["a little sugar in my cup of tea"],"a little sugar in my cup of tea","isn't much + danh từ không đếm được = only a little + danh từ đó.",{lead:"There is only",tail:"."}),
+ tx("There aren't many students in the school library today.",["a few students in the school library today"],"a few students in the school library today","aren't many + danh từ đếm được số nhiều = only a few + danh từ đó.",{lead:"There are only",tail:"."}),
+ tx("It's a good idea to eat more vegetables every day.",["eat more vegetables every day","eat more vegetables everyday"],"eat more vegetables every day","It's a good idea to V = You should + V. ('every day' viết tách thành hai từ khi là trạng từ.)",{lead:"You should",tail:"."})
+]}
+];
+/*DATA_END*/
+
+var PARTS={lf:"LANGUAGE FOCUS",rd:"READING",wr:"WRITING"};
+
+/* ---------- helpers ---------- */
+function $(s,r){return (r||document).querySelector(s);}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+function fmt(s){
+  return esc(s)
+    .replace(/\[\[(.+?)\]\]/g,"<u>$1</u>")
+    .replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>")
+    .replace(/\{(\d)\}/g,'<span class="gap"><b>$1</b></span>')
+    .replace(/_{3,}/g,'<span class="blank"></span>')
+    .replace(/\n/g,"<br>");
+}
+function norm(s){return String(s||"").toLowerCase().replace(/[\u2018\u2019`]/g,"'").replace(/[.,;:!?"]/g," ").replace(/\s+/g," ").trim();}
+function ident(n){var a=[];for(var i=0;i<n;i++)a.push(i);return a;}
+function shuffled(n){var a=ident(n);for(var i=n-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function fmt10(r,t){var x=Math.round(r/t*100)/10;return x%1===0?String(x):x.toFixed(1);}
+var store={get:function(k){try{return localStorage.getItem(k);}catch(e){return null;}},set:function(k,v){try{localStorage.setItem(k,v);}catch(e){}}};
+var reduce=false;try{reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;}catch(e){}
+function go(el){if(el&&el.scrollIntoView)el.scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"});}
+
+/* ---------- signs ---------- */
+var SIGN={
+ shoes:'<svg viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Sign: a shoe crossed out"><circle cx="60" cy="60" r="54" fill="#1d1d22"/><circle cx="60" cy="60" r="46" fill="#ffffff"/><path d="M30 68 L30 50 Q30 45 36 45 L44 45 L50 57 L74 63 Q92 67 92 75 L92 80 L30 80 Z" fill="#1d1d22"/><rect x="30" y="80" width="62" height="5" rx="2" fill="#1d1d22"/><line x1="27" y1="27" x2="93" y2="93" stroke="#c1272d" stroke-width="8" stroke-linecap="round"/></svg>',
+ phone:'<svg viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Sign: a mobile phone crossed out"><circle cx="60" cy="60" r="54" fill="#1d1d22"/><circle cx="60" cy="60" r="46" fill="#ffffff"/><rect x="46" y="30" width="28" height="56" rx="5" fill="#ffffff" stroke="#1d1d22" stroke-width="5"/><rect x="52" y="38" width="16" height="30" rx="1" fill="#1d1d22"/><circle cx="60" cy="77" r="3" fill="#1d1d22"/><path d="M36 44 Q30 58 36 72" fill="none" stroke="#1d1d22" stroke-width="4" stroke-linecap="round"/><path d="M84 44 Q90 58 84 72" fill="none" stroke="#1d1d22" stroke-width="4" stroke-linecap="round"/><line x1="27" y1="27" x2="93" y2="93" stroke="#c1272d" stroke-width="8" stroke-linecap="round"/></svg>',
+ dog:'<svg viewBox="0 0 140 190" width="112" height="152" role="img" aria-label="Sign: Danger, beware of dog"><rect x="3" y="3" width="134" height="184" rx="8" fill="#ffffff" stroke="#1d1d22" stroke-width="4"/><rect x="14" y="12" width="112" height="28" rx="14" fill="#1d1d22"/><text x="70" y="32" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="16" fill="#ffffff">DANGER</text><path d="M104 88 Q122 76 124 64" fill="none" stroke="#1d1d22" stroke-width="7" stroke-linecap="round"/><rect x="48" y="82" width="58" height="28" rx="10" fill="#1d1d22"/><circle cx="44" cy="82" r="12" fill="#1d1d22"/><polygon points="36,74 40,62 48,74" fill="#1d1d22"/><rect x="28" y="83" width="16" height="9" rx="3" fill="#1d1d22"/><rect x="52" y="104" width="8" height="26" rx="2" fill="#1d1d22"/><rect x="63" y="104" width="8" height="26" rx="2" fill="#1d1d22"/><rect x="88" y="104" width="8" height="26" rx="2" fill="#1d1d22"/><rect x="98" y="104" width="8" height="26" rx="2" fill="#1d1d22"/><text x="70" y="156" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="19" fill="#1d1d22">BEWARE</text><text x="70" y="177" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="19" fill="#1d1d22">OF DOG</text></svg>'
+};
+
+/* ---------- state ---------- */
+var Q=[];
+G.forEach(function(g){g.items.forEach(function(it,i){var q=Object.assign({},it);q.id=g.id+(i+1);q.gid=g.id;q.g=g;q.i=i;Q.push(q);});});
+var S={part:"all",type:"all",ans:{},graded:{},ord:{},shuffle:store.get("en8.shuffle")==="1",attempt:1,onlyWrong:false,name:store.get("en8.name")||""};
+Q.forEach(function(q){if(q.o)S.ord[q.id]=S.shuffle?shuffled(q.o.length):ident(q.o.length);});
+
+function scope(){return Q.filter(function(q){return (S.part==="all"||q.g.part===S.part)&&(S.type==="all"||q.gid===S.type);});}
+function isAnswered(q){return q.text?String(S.ans[q.id]||"").trim()!=="":S.ans[q.id]!==undefined;}
+function isRight(q){
+  if(!isAnswered(q))return false;
+  if(q.text){var v=norm(S.ans[q.id]);return q.accept.some(function(a){return norm(a)===v;});}
+  return [].concat(q.a).indexOf(Number(S.ans[q.id]))>-1;
+}
+function letter(p){return String.fromCharCode(65+p);}
+function keyText(q){return [].concat(q.a).map(function(k){var p=S.ord[q.id].indexOf(k);return letter(p)+". "+q.o[k];}).join("   /   ");}
+function modelFull(q){return q.lead!==undefined?q.lead+" "+q.model+(q.tail||"."):q.model;}
+
+/* ---------- render ---------- */
+function chip(k,html,on,kind){return '<button type="button" class="chip'+(on?" on":"")+'" data-kind="'+kind+'" data-k="'+k+'" aria-pressed="'+on+'">'+html+'</button>';}
+function renderFilters(){
+  var pc=function(p){return Q.filter(function(q){return p==="all"||q.g.part===p;}).length;};
+  $("#fpart").innerHTML=[["all","All"],["lf","LANGUAGE FOCUS"],["rd","READING"],["wr","WRITING"]].map(function(x){return chip(x[0],x[1]+" <i>"+pc(x[0])+"</i>",S.part===x[0],"part");}).join("");
+  var types=G.filter(function(g){return S.part==="all"||g.part===S.part;});
+  $("#ftype").innerHTML=chip("all","All types",S.type==="all","type")+types.map(function(g){return chip(g.id,esc(g.chip)+" <i>"+g.items.length+"</i>",S.type===g.id,"type");}).join("");
+}
+function optsHtml(q,graded){
+  var ord=S.ord[q.id],v=S.ans[q.id],keys=[].concat(q.a);
+  var long=q.o.some(function(t){return t.length>34;});
+  return '<div class="opts'+(long?" long":"")+'" role="radiogroup" aria-label="Choices">'+ord.map(function(k,pos){
+    var chosen=String(v)===String(k),isKey=keys.indexOf(k)>-1,cls="opt";
+    if(chosen)cls+=" picked";
+    if(graded){if(isKey)cls+=" key";else if(chosen)cls+=" miss";}
+    return '<label class="'+cls+'"><input type="radio" name="r-'+q.id+'" value="'+k+'"'+(chosen?" checked":"")+(graded?" disabled":"")+'><span class="badge">'+letter(pos)+'</span><span class="otxt">'+esc(q.o[k])+'</span>'+(graded&&isKey?'<span class="mark" aria-label="correct">✓</span>':"")+(graded&&chosen&&!isKey?'<span class="mark" aria-label="wrong">✗</span>':"")+'</label>';
+  }).join("")+'</div>';
+}
+function textHtml(q,graded){
+  var v=S.ans[q.id]||"",st=graded?(isRight(q)?" ok":" bad"):"",wide=q.lead!==undefined;
+  var inp='<input class="fill'+st+(wide?" wide":"")+'" id="in-'+q.id+'" data-id="'+q.id+'" type="text" value="'+esc(v)+'"'+(graded?" disabled":"")+' autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="'+(wide?"Type your answer":"…")+'" aria-label="Your answer">';
+  if(wide){
+    return '<div class="qtext">'+fmt(q.q)+'</div><div class="trans"><span class="arrow">→</span><span class="lead">'+esc(q.lead)+'</span>'+inp+'<span class="tail">'+esc(q.tail||".")+'</span></div>';
+  }
+  var p=q.q.split("____");
+  return '<div class="qtext">'+esc(p[0])+inp+esc(p[1]||"")+(q.hint?' <span class="hint">('+esc(q.hint)+')</span>':"")+'</div>';
+}
+function fbHtml(q){
+  var ok=isRight(q),blank=!isAnswered(q);
+  var head=blank?"Chưa trả lời":ok?"Chính xác!":"Chưa đúng";
+  var ico=blank?"–":ok?"✓":"✗";
+  var lines="";
+  if(q.text){
+    var mine=String(S.ans[q.id]||"").trim();
+    if(!ok)lines+='<p class="fbl"><span>Bạn viết</span> '+(mine?esc(mine):"<em>(để trống)</em>")+'</p>';
+    lines+='<p class="fbl"><span>Đáp án</span> <b>'+esc(modelFull(q))+'</b></p>';
+  }else if(!ok){
+    lines='<p class="fbl"><span>Đáp án</span> <b>'+esc(keyText(q))+'</b></p>';
+  }
+  return '<div class="fb '+(blank?"blank":ok?"good":"bad")+'"><p class="fbh"><span class="ico"><b>'+ico+'</b></span>'+head+'</p>'+lines+'<p class="fbe">'+esc(q.e)+'</p>'+(q.note?'<p class="fbn">'+esc(q.note)+'</p>':"")+'</div>';
+}
+function qHtml(q){
+  var graded=!!S.graded[q.id];
+  var st=graded?(isRight(q)?" right":" wrong"):"";
+  var body="";
+  if(q.text){body=textHtml(q,graded);}
+  else{
+    body=(q.sign?'<div class="signbox">'+SIGN[q.sign]+'</div>':"")+
+      (q.q?'<div class="qtext">'+fmt(q.q)+'</div>':"")+
+      (q.lines?'<ul class="lines">'+q.lines.map(function(l){return '<li><b>'+l[0]+'.</b> '+esc(l[1])+'</li>';}).join("")+'</ul>':"")+
+      optsHtml(q,graded);
+  }
+  return '<article class="q'+st+'" id="q-'+q.id+'" data-id="'+q.id+'"><span class="num" aria-label="Question '+(q.i+1)+'">'+(q.i+1)+'</span><div class="qbody">'+body+(graded?fbHtml(q):"")+'</div></article>';
+}
+function groupHtml(g,qs){
+  var h='<section class="grp" id="g-'+g.id+'"><header class="gh"><h3>'+esc(g.title)+'</h3><p class="instr">'+esc(g.instr)+'</p></header>';
+  if(g.passage){
+    h+='<div class="card passage">'+g.passage.map(function(p,k){return '<p>'+(g.numbered?'<span class="pn" aria-label="Paragraph '+(k+1)+'">'+(k+1)+'</span>':"")+fmt(p)+'</p>';}).join("")+'</div>';
+  }
+  return h+'<div class="qs">'+qs.map(qHtml).join("")+'</div></section>';
+}
+function resultHtml(sc){
+  if(!sc.length||!sc.every(function(q){return S.graded[q.id];}))return "";
+  var total=sc.length,r=sc.filter(isRight).length,s10=fmt10(r,total),v=Math.round(r/total*1000)/10;
+  var msg=v>=90?"Xuất sắc! Bạn nắm rất chắc phần này.":v>=80?"Rất tốt. Xem lại vài câu sai bên dưới là xong.":v>=65?"Khá tốt. Đọc kỹ phần giải thích của các câu sai rồi làm lại nhé.":v>=50?"Đạt, nhưng cần ôn thêm. Đọc lời giải từng câu rồi bấm Try again.":"Cần ôn thêm. Đọc kỹ lời giải, rồi làm lại để nhớ lâu hơn.";
+  var rows=G.map(function(g){
+    var qs=sc.filter(function(q){return q.gid===g.id;});if(!qs.length)return "";
+    var c=qs.filter(isRight).length;
+    return '<li><span>'+esc(g.chip)+'</span><span class="rbar"><i style="width:'+(c/qs.length*100)+'%"></i></span><span class="rs">'+c+'/'+qs.length+'</span></li>';
+  }).join("");
+  var wrongN=total-r;
+  return '<section class="card result" id="result" tabindex="-1"><div class="rtop"><div><p class="rwho">Kết quả của '+esc(S.name.trim())+(S.attempt>1?' · Lần làm '+S.attempt:"")+'</p><p class="score">'+r+'<small>/ '+total+' câu đúng</small></p><p class="rmsg">'+msg+'</p></div><div class="ten">'+s10+'<small>trên thang 10</small></div></div><ul class="rows">'+rows+'</ul><div class="ract">'+(wrongN>0?'<button type="button" class="btn ghost" data-act="wrong">'+(S.onlyWrong?"Show all questions":"Show wrong answers only ("+wrongN+")")+'</button>':"")+'<button type="button" class="btn" data-act="retry">Try again</button></div></section>';
+}
+function render(){
+  var sc=scope(),h="",last=null;
+  G.forEach(function(g){
+    var qs=sc.filter(function(q){return q.gid===g.id;});if(!qs.length)return;
+    if(S.part==="all"&&g.part!==last){h+='<h2 class="part">'+PARTS[g.part]+'</h2>';last=g.part;}
+    h+=groupHtml(g,qs);
+  });
+  var list=$("#list");
+  list.className=S.onlyWrong?"only-wrong":"";
+  list.innerHTML=resultHtml(sc)+h;
+  updateBar();
+}
+function updateBar(){
+  var sc=scope(),total=sc.length;
+  var done=total>0&&sc.every(function(q){return S.graded[q.id];});
+  var btn=$("#submit"),fb=$("#fillbar");
+  if(done){
+    var r=sc.filter(isRight).length;
+    $("#statMain").textContent=r+" / "+total;
+    $("#statSub").textContent="correct · "+fmt10(r,total)+" / 10";
+    fb.style.width=(r/total*100)+"%";fb.className="fillbar done";
+    btn.textContent="Try again";btn.dataset.mode="retry";
+  }else{
+    var a=sc.filter(isAnswered).length;
+    $("#statMain").textContent=a+" / "+total;
+    $("#statSub").textContent="answered";
+    fb.style.width=(total?a/total*100:0)+"%";fb.className="fillbar";
+    btn.textContent="Submit";btn.dataset.mode="submit";
+  }
+}
+
+/* ---------- actions ---------- */
+function submit(){
+  if(!S.name.trim()){
+    $("#nameErr").hidden=false;
+    var n=$("#name");n.focus();go(n.closest(".namebox"));
+    return;
+  }
+  $("#nameErr").hidden=true;
+  scope().forEach(function(q){S.graded[q.id]=true;});
+  S.onlyWrong=false;
+  render();
+  go($("#result"));
+}
+function retry(){
+  scope().forEach(function(q){
+    delete S.ans[q.id];delete S.graded[q.id];
+    if(q.o)S.ord[q.id]=S.shuffle?shuffled(q.o.length):ident(q.o.length);
+  });
+  S.attempt++;S.onlyWrong=false;
+  render();
+  go($(".filters"));
+}
+
+document.addEventListener("click",function(e){
+  var c=e.target.closest(".chip");
+  if(c){
+    if(c.dataset.kind==="part"){S.part=c.dataset.k;S.type="all";}
+    else{S.type=c.dataset.k;}
+    S.onlyWrong=false;
+    renderFilters();render();go($(".filters"));
+    return;
+  }
+  var a=e.target.closest("[data-act]");
+  if(a){
+    if(a.dataset.act==="retry")retry();
+    else if(a.dataset.act==="wrong"){S.onlyWrong=!S.onlyWrong;render();go($("#result"));}
+  }
+});
+$("#submit").addEventListener("click",function(){if(this.dataset.mode==="retry")retry();else submit();});
+
+$("#list").addEventListener("change",function(e){
+  var t=e.target;
+  if(t.matches('input[type="radio"]')){
+    var id=t.name.slice(2);S.ans[id]=t.value;
+    var box=t.closest(".opts");
+    box.querySelectorAll(".opt").forEach(function(l){l.classList.toggle("picked",l.querySelector("input").checked);});
+    updateBar();
+  }
+});
+$("#list").addEventListener("input",function(e){
+  var t=e.target;
+  if(t.classList&&t.classList.contains("fill")){S.ans[t.dataset.id]=t.value;updateBar();}
+});
+
+$("#name").value=S.name;
+$("#name").addEventListener("input",function(){
+  S.name=this.value;store.set("en8.name",S.name);
+  if(S.name.trim())$("#nameErr").hidden=true;
+});
+$("#shuffle").checked=S.shuffle;
+$("#shuffle").addEventListener("change",function(){
+  S.shuffle=this.checked;store.set("en8.shuffle",S.shuffle?"1":"0");
+  Q.forEach(function(q){
+    if(q.o&&!isAnswered(q)&&!S.graded[q.id])S.ord[q.id]=S.shuffle?shuffled(q.o.length):ident(q.o.length);
+  });
+  render();
+});
+
+renderFilters();
+render();
+})();
+</script>
+
+</body></html>
